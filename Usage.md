@@ -23,7 +23,7 @@ public void onEnable() {
     // Setup the correspond adapt for this server version.
     adaptManager.findAdapt();
     // Setup the adapt that requires the server.
-    adaptManager.adapt(new v1_8_R3());
+    adaptManager.adapt(new AdaptHandler());
 
     // Returns the current adapt used.
     // NOTE: Will be returns null if there not an adapt set.
