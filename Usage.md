@@ -9,7 +9,7 @@ If you're using versions higher to 1.16 (+1.17), the AdaptManager isn't required
 
 Example: 
 ```Java
-XTitle.titleManager(adaptManager.getAdapt()); // Will be return null because there not an adapt set.
+XTitle.newTitleManager(adaptManager.getAdapt()); // Will be return null because there not an adapt set.
 ```
 
 Importment:
@@ -19,7 +19,7 @@ private AdaptManager adaptManager;
 @Override
 public void onEnable() {
     // Initializes the object with a new instance of SimpleAdaptManager object.
-    adaptManager = XTitle.adaptManager();
+    adaptManager = XTitle.newAdaptManager();
     // Setup the correspond adapt for this server version.
     adaptManager.findAdapt();
     // Setup the adapt that requires the server.
@@ -43,7 +43,7 @@ So, how to I can use it for reset/send a title to player.
 
 First you need get/create a `TitleManager` instance. Example:
 ```Java
-TitleManager titleManager = XTitle.titleManager(adaptManager.getAdapt()); // Returns the current adapt that being used, if there not set a one will be return null.
+TitleManager titleManager = XTitle.newTitleManager(adaptManager.getAdapt()); // Returns the current adapt that being used, if there not set a one will be return null.
 ```
 
 Now, for send a title just we call to some interface method. Example:
